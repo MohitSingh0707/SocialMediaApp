@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "module": "EsNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2020",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+
+  }
+}
